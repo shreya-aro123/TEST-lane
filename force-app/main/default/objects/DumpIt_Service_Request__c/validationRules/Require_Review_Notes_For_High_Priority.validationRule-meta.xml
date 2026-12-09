@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Review_Notes_For_High_Priority</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(OR(ISPICKVAL(DumpIt_Priority__c, &apos;High&apos;), ISPICKVAL(DumpIt_Priority__c, &apos;Critical&apos;)), DumpIt_Requires_Review__c, ISBLANK(DumpIt_Review_Notes__c))</errorConditionFormula>
+    <errorMessage>Review Notes are required for high-priority requests requiring review.</errorMessage>
+</ValidationRule>

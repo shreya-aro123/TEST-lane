@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>DumpIt_Open_Records</fullName>
+    <columns>NAME</columns>
+    <columns>DumpIt_Status__c</columns>
+    <columns>DumpIt_Review_Date__c</columns>
+    <filterScope>Everything</filterScope>
+    <filters>
+        <field>DumpIt_Status__c</field>
+        <operation>equals</operation>
+        <value>New</value>
+    </filters>
+    <label>DumpIt Open Records</label>
+</ListView>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Approved_Requires_Stage</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(DumpIt_Is_Approved__c, NOT(ISPICKVAL(DumpIt_Stage__c, &quot;Approved&quot;)))</errorConditionFormula>
+    <errorMessage>Stage must be Approved when Is Approved is checked.</errorMessage>
+</ValidationRule>

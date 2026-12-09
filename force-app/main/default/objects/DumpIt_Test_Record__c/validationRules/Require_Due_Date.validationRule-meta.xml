@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Require_Due_Date</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(ISPICKVAL(DumpIt_Test_Status__c, &quot;InProgress&quot;), ISBLANK(DumpIt_Test_Due_Date__c))</errorConditionFormula>
+    <errorMessage>Enter a due date before setting the status to In Progress.</errorMessage>
+</ValidationRule>

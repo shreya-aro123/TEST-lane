@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomTab xmlns="http://soap.sforce.com/2006/04/metadata">
+    <frameHeight>600</frameHeight>
+    <hasSidebar>false</hasSidebar>
+    <label>DumpIt Stress Tab 03</label>
+    <motif>Custom53: Bell</motif>
+    <url>https://example.com/dumpit-stress-tab-03</url>
+    <urlEncodingKey>UTF-8</urlEncodingKey>
+</CustomTab>

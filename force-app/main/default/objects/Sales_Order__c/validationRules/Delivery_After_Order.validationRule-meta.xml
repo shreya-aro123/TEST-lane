@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Delivery_After_Order</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(NOT(ISBLANK(Requested_Delivery__c)), NOT(ISBLANK(Order_Date__c)), Requested_Delivery__c &lt; Order_Date__c)</errorConditionFormula>
+    <errorDisplayField>Requested_Delivery__c</errorDisplayField>
+    <errorMessage>Requested delivery cannot be before the order date.</errorMessage>
+</ValidationRule>

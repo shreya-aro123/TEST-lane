@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Fulfill_Requires_Permission</fullName>
+    <active>true</active>
+    <description>Uses a custom permission</description>
+    <errorConditionFormula>AND(ISCHANGED(Status__c), ISPICKVAL(Status__c, &quot;Fulfilled&quot;), NOT($Permission.Fulfill_Orders))</errorConditionFormula>
+    <errorDisplayField>Status__c</errorDisplayField>
+    <errorMessage>You need the Fulfill Orders permission to fulfil an order.</errorMessage>
+</ValidationRule>

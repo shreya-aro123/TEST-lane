@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Rush_Requires_Delivery</fullName>
+    <active>true</active>
+    <errorConditionFormula>AND(RecordType.DeveloperName = &quot;Rush_Order&quot;, ISBLANK(Requested_Delivery__c))</errorConditionFormula>
+    <errorDisplayField>Requested_Delivery__c</errorDisplayField>
+    <errorMessage>Rush orders must have a requested delivery date.</errorMessage>
+</ValidationRule>
