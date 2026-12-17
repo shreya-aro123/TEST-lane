@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UiWidgetBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Lead Table</masterLabel>
+    <description>Displays Lead records in a table.</description>
+    <widgetType>JSON</widgetType>
+</UiWidgetBundle>

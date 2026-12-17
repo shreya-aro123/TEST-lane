@@ -1,0 +1,12 @@
+{
+  "renderer" : {
+    "componentOverrides" : {
+      "$" : {
+        "definition" : "@widget/c/leadTable",
+        "attributes" : {
+          "leads" : "{!$attrs.outputValues.leads}"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>This server will let the user do all the CRUD operations on lead records.</description>
+    <masterLabel>Lead Management</masterLabel>
+    <resources>
+        <description>Renders Lead query results as a table.</description>
+        <resourceName>leadTableWidget</resourceName>
+        <resourceTitle>Lead Table</resourceTitle>
+        <resourceUri>ui://widget/lightningType/c__leadTableResult</resourceUri>
+    </resources>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-LeadMcpUpdate</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>LeadMcpUpdate</operation>
+        </apiDefinition>
+        <descriptionOverride>Updates an existing Lead by Id. Pass the fields to change as a JSON object.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>LeadMcpUpdateapex_LeadMcpUpdate</toolName>
+        <toolTitle>LeadMcpUpdate</toolTitle>
+    </tools>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-LeadMcpGet</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>LeadMcpGet</operation>
+        </apiDefinition>
+        <descriptionOverride>Retrieves Lead records, optionally filtered by a single field/value pair. Returns matching records as JSON.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>LeadMcpGetapex_LeadMcpGet</toolName>
+        <toolTitle>LeadMcpGet</toolTitle>
+        <uiResource>leadTableWidget</uiResource>
+    </tools>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-LeadMcpDelete</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>LeadMcpDelete</operation>
+        </apiDefinition>
+        <descriptionOverride>Deletes a Lead record by Id.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>LeadMcpDeleteapex_LeadMcpDelete</toolName>
+        <toolTitle>LeadMcpDelete</toolTitle>
+    </tools>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-LeadMcpCreate</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>LeadMcpCreate</operation>
+        </apiDefinition>
+        <descriptionOverride>Creates a new Lead in Salesforce. Requires firstName, lastName, and email — these must be values the user has explicitly stated in the conversation. Never invent, guess, or substitute placeholder values (e.g. &apos;John Doe&apos;, &apos;test@example.com&apos;, &apos;N/A&apos;) for any of these fields. If the user has not provided all three, do not call this tool. Instead, ask the user directly for the missing information and wait for their reply before calling this tool. Any other Lead field can be passed via additionalFieldsJson. If LeadSource is not supplied, it defaults to &quot;Web&quot;.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>LeadMcpCreateapex_LeadMcpCreate</toolName>
+        <toolTitle>LeadMcpCreate</toolTitle>
+    </tools>
+</McpServerDefinition>

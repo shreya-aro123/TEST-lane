@@ -1,0 +1,11 @@
+{
+  "title" : "leadTableOutputValues",
+  "lightning:type" : "lightning__objectType",
+  "unevaluatedProperties" : false,
+  "properties" : {
+    "leads" : {
+      "title" : "Leads",
+      "lightning:type" : "lightning__listType"
+    }
+  }
+}
